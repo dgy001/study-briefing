@@ -1,0 +1,14 @@
+inputs/
+results/
+logs/
+.local/
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*token*
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

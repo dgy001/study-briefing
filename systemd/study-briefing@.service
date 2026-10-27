@@ -1,0 +1,11 @@
+[Unit]
+Description=Study recall briefing (%i)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/study-briefing
+EnvironmentFile=%h/study-briefing/.local/runner.env
+ExecStart=/usr/bin/python3 %h/study-briefing/briefing.py --mode %i --input %h/study-briefing/inputs/current.json
+TimeoutStartSec=75
+StandardOutput=journal
+StandardError=journal

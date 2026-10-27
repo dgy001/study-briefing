@@ -1,0 +1,56 @@
+{
+  "practice_sample": true,
+  "course": "Practice Computing",
+  "confirmed_courses": [
+    "Practice Computing"
+  ],
+  "assignment": {
+    "title": "Compare subclass behavior",
+    "course": "Practice Computing",
+    "targets": [
+      "inheritance",
+      "polymorphism"
+    ],
+    "source_id": "practice-assignment",
+    "content": "In Python, explain how subclasses can respond differently to one common method call. Review inheritance and polymorphism before writing your own example."
+  },
+  "sources": [
+    {
+      "id": "oop-lesson",
+      "path": "oop-lesson.md",
+      "course": "Practice Computing",
+      "kind": "lesson",
+      "occurred": true,
+      "at": "2026-10-20T10:00:00+08:00",
+      "topic": "Inheritance and polymorphism",
+      "targets": [
+        "inheritance",
+        "polymorphism"
+      ]
+    },
+    {
+      "id": "git-lesson",
+      "path": "git-lesson.md",
+      "course": "Practice Computing",
+      "kind": "lesson",
+      "occurred": true,
+      "at": "2026-10-26T10:00:00+08:00",
+      "topic": "Local and remote Git history",
+      "targets": [
+        "git"
+      ]
+    },
+    {
+      "id": "future-plan",
+      "path": "future-plan.md",
+      "course": "Practice Computing",
+      "kind": "preparation",
+      "occurred": false,
+      "at": "2026-10-28T10:00:00+08:00",
+      "topic": "Planned class",
+      "targets": [
+        "inheritance"
+      ]
+    }
+  ]
+}

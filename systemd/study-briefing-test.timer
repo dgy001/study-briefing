@@ -1,0 +1,7 @@
+[Unit]
+Description=Disposable observed study briefing test
+
+[Timer]
+OnActiveSec=30s
+Unit=study-briefing@pre-evening.service
+RemainAfterElapse=no

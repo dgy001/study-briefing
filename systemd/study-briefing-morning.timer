@@ -1,0 +1,10 @@
+[Unit]
+Description=Proposed morning study recall schedule
+
+[Timer]
+OnCalendar=*-*-* 07:15:00 Asia/Shanghai
+Unit=study-briefing@morning.service
+Persistent=false
+
+[Install]
+WantedBy=timers.target
