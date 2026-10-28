@@ -15,3 +15,10 @@
 - A private Git remote and usable push authentication are not available. No public repository was created and no unrelated remote was changed.
 
 The final demonstration set uses the corrected source facts and the runner-controlled missing-evidence header. Generated files and logs remain excluded from Git.
+
+
+2026-10-28, Asia/Shanghai:
+- Confirmed the host runs systemd, but this student's UID 1002 has no login session or running user manager. Both user@1002.service and its runtime-directory unit are inactive/dead. Strictly host-verified localhost SSH rejected the existing authentication; no service or timer invocation was claimed.
+- The user approved a new private study-briefing repository. Created https://github.com/dgy001/study-briefing, configured origin, and used a normal git push to publish main with the existing Git HTTPS authentication. No new authentication setup was needed.
+- Re-read refs/heads/main through git ls-remote: it matched 8b8b0049df0488fe9b6e51b34cc43ee98b4e5c42. Opened the repository and verified Private visibility and the actual reusable source tree. The earlier inference from an unlogged-in gh CLI did not establish that normal Git authentication was unavailable; the actual push resolved that uncertainty.
+- Updated these handoff notes. Runner, shared skill, fixtures and tests are unchanged from the previously verified source; accepted briefings and the eight tests were not rerun.
