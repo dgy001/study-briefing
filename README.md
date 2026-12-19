@@ -1,24 +1,24 @@
-# 📚 Study Briefing
+# Study Briefing · 课前与晚自习前的学习简报
 
-> **One reusable AI skill, two daily review modes (morning & pre-evening)—zero external Python dependencies.**
->
-> *轻量级学习简报调度器：单一技能驱动早间与睡前两种复盘模式，零第三方 Python 依赖，开箱即测。*
+A single [study skill](skills/study-briefing/SKILL.md) selects different evidence for morning review and pre-evening homework preparation. The repository includes synthetic fixtures so you can verify selection without connecting an account.
 
----
+## Test offline
 
-One saved skill, two review modes. Python 3.9+ and an existing approved OpenCode service are required; there are no Python package dependencies.
-
-The checked-in fixtures are synthetic practice samples, not a personal classroom integration. Run from this project:
+Use Python 3.9 or later. No third-party Python packages or model credentials are needed for these tests.
 
 ```sh
-export PATH="$HOME/.opencode/bin:$PATH"
-export STUDY_MODEL_COMMAND='["opencode","run","--server","http://172.17.0.1:4096","--format","json","--agent","build"]'
 python3 -m unittest discover -s tests -v
-python3 briefing.py --mode morning --input fixtures/practice.json --now 2026-10-27T07:00:00+08:00
-python3 briefing.py --mode pre-evening --input fixtures/practice.json --now 2026-10-27T19:00:00+08:00
-python3 briefing.py --mode pre-evening --input fixtures/missing-record.json --now 2026-10-27T19:00:00+08:00
 ```
 
-The service address above is the existing endpoint reported by this student's approved school environment. Other installations should set their existing executor through `STUDY_MODEL_COMMAND`; do not start a replacement server. The runner reads `skills/study-briefing/SKILL.md` on every uncached run. No separate global installation is needed.
+The tests cover the latest completed class, earlier relevant material, irrelevant sources, missing evidence and malformed output.
 
-Read `docs/handoff.md` for actual verification status. `systemd` templates are proposals until the approved user manager and teacher-tested runner are available. They are not installed or enabled automatically. See `systemd/README.md`. Keep private inputs, outputs, logs, and credentials out of version control.
+## Generate a practice briefing
+
+Generation requires an approved OpenCode executor. Set `STUDY_MODEL_COMMAND` locally to the JSON argument array for that installation. The runner defaults to `["opencode","run","--format","json","--agent","build"]`. Review the [architecture](docs/architecture.md) and [handoff](docs/handoff.md) before using a provider.
+
+```sh
+python3 briefing.py --mode morning --input fixtures/practice.json --now 2026-10-27T07:00:00+08:00
+python3 briefing.py --mode pre-evening --input fixtures/practice.json --now 2026-10-27T19:00:00+08:00
+```
+
+早间模式回顾上过的课，晚自习前模式按任务选择相关资料。示例使用虚构数据。个人输入、生成结果和日志留在本机。仓库中的 [systemd 模板](systemd/README.md) 需要单独配置，默认不会启用。
